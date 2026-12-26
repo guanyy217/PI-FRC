@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.dll
+*.so
+/sonar-check/
+/plots/
+/PI-FRC-Sonar/run*/
+/runs/
+/plots-*/
+/figures/build*/
+/sonar-check-*/
