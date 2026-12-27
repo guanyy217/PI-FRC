@@ -11,6 +11,10 @@
 - 要验证训练和评分，请使用 [PI-FRC-Sonar](PI-FRC-Sonar/README.md)。只提供 Sonar 在 20% 正组污染下的五次固定划分，覆盖表 1 的一个设置，不能据此复现八个库的全部比较。
 - Sonar 来自 Terry Sejnowski 与 R. Gorman 的 [UCI 原始数据](https://doi.org/10.24432/C5T01Q)。[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 适用于这份来源数据，处理说明见[数据出处](PI-FRC-Sonar/README.md#数据出处)。请保留作者、来源、许可和变更说明。此处未为代码、论文或其他实验材料另行授予许可，各依赖沿用其自身许可。
 
+## Check the population identity with tied scores
+
+Run [`python check_score_ties.py`](check_score_ties.py) with Python 3.9 or later. This standalone example uses rational arithmetic on constructed finite distributions. It checks the raw and smoothed areas and their removed portions separately for all 21,600 combinations. At a jump, both CDFs move along the same segment parameter. A cut at an atom uses its right endpoint. This convention gives tied pairs half credit. The check concerns exact population mixtures. It does not evaluate a fitted classifier or its gradient.
+
 ## Train PI-FRC on one small dataset
 
 [中文说明、五组参数和数据出处](PI-FRC-Sonar/README.md) · [Sonar example](PI-FRC-Sonar/)
